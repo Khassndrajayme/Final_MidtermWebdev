@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us - CatSandraSM</title>
+  <link rel="stylesheet" href="../src/css/style.css">
+  <script>
+    if (!localStorage.getItem("isLoggedIn")) {
+      window.location.href = "login.html";
+    }
+  </script>
+</head>
+<body>
+  <div class="app-container">
+    
+    <header class="top-header">
+      <div class="header-left">
+        <h1 style="margin: 0;">About Us</h1>
+      </div>
+      <img src="../assets/img/camera.png" class="camera-logo">
+    </header>
+
+    <div style="margin-top: 30px;">
+      <p class="about-text">Welcome to <strong>CatSandraSM</strong>—your purr-fectly secure and cozy corner of the internet! I built CatSandraSM because I believe connecting with friends shouldn't mean sacrificing your privacy.</p>
+      
+      <p class="about-text">Inspired by the cozy, easy-to-use feel of chat apps and designed with a soft, minimalist touch, this platform puts your safety first. No intrusive AI tracking, no data spying, just a lightweight space where you can share your thoughts, chat with your favorite people, and express yourself freely.</p>
+      
+      <p class="about-text">Whether you're here to check the main feed, catch up with your circle, or just enjoy a calm digital vibe, CatSandraSM keeps things simple, secure, and entirely yours. Make yourself at home!</p>
+      
+      <p class="about-text" style="font-style: italic; margin-top: 30px;">Gossip well, because what happens in the litter box stays in the litter box.</p>
+    </div>
+
+    <nav class="bottom-nav">
+      <a href="../index.html" class="nav-item">
+        <img src="../assets/img/message.png"> Chat
+      </a>
+      <a href="about.html" class="nav-item">
+        <img src="../assets/img/AboutMe.png"> About Me
+      </a>
+      <a href="feed.html" class="nav-item">
+        <img src="../assets/img/feed.png"> Feed
+      </a>
+      <a href="profile.html" class="nav-item">
+        <img src="../assets/img/user.png"> Khassy
+      </a>
+    </nav>
+
+  </div>
+</body>
+</html>

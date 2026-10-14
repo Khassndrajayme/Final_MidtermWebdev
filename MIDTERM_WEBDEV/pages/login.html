@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - CatSandraSM</title>
+  <link rel="stylesheet" href="../src/css/style.css">
+</head>
+<body>
+  <div class="app-container">
+    <div class="auth-wrapper">
+      
+      <div style="display: flex; align-items: center; margin-bottom: 60px;">
+        <img src="../assets/img/logo.png" class="peeking-cat">
+        <button class="logo-btn" style="background-color: var(--box-bg);">LOGIN</button>
+      </div>
+
+      <p style="margin-bottom: 20px;">Input Info to Login</p>
+      
+      <input type="text" class="input-box" placeholder="USERNAME">
+      <input type="password" class="input-box" placeholder="PASSWORD">
+      
+      <div style="display: flex; justify-content: space-between; width: 100%; margin-top: 150px;">
+        <button class="input-box" style="width: auto; padding: 10px 30px;" onclick="window.location.href='signup.html'">Signup</button>
+        <button class="input-box" style="width: auto; padding: 10px 20px;">Forgot Password?</button>
+      </div>
+
+      <button class="input-box" style="background-color: var(--border-color); margin-top: 30px; color: white;" 
+        onclick="localStorage.setItem('isLoggedIn', 'true'); window.location.href='../index.html'">
+        ENTER APP
+      </button>
+
+    </div>
+  </div>
+</body>
+</html>

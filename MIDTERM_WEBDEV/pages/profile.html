@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile - CatSandraSM</title>
+  <link rel="stylesheet" href="../src/css/style.css">
+  <script>
+    if (!localStorage.getItem("isLoggedIn")) {
+      window.location.href = "login.html";
+    }
+  </script>
+</head>
+<body>
+  <div class="app-container">
+    
+    <header class="top-header">
+      <div class="header-left">
+        <img src="../assets/img/logo.png" class="peeking-cat">
+        <button class="logo-btn" onclick="localStorage.removeItem('isLoggedIn'); window.location.href='login.html'">Logout</button>
+      </div>
+      <img src="../assets/img/camera.png" class="camera-logo">
+    </header>
+
+    <div class="profile-section">
+      <div class="profile-top">
+        <div class="profile-user">
+          <img src="../assets/img/user.png">
+          <p>Khassy</p>
+        </div>
+        <div class="note-box">
+          <p>Note:</p><br>
+          <p>I need a 6-month holiday, twice a year</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="profile-section">
+      <p>Highlight</p>
+      <div class="highlight-row">
+        <img src="../assets/img/khassy1.png">
+        <img src="../assets/img/khassy2.png">
+        <img src="../assets/img/khassy3.png">
+      </div>
+    </div>
+
+    <div class="profile-section">
+      <p>Friends</p>
+      <div class="friends-row">
+        <div class="friend-item"><div class="avatar-black"></div>Khassandra</div>
+        <div class="friend-item"><div class="avatar-black"></div>Louise</div>
+        <div class="friend-item"><div class="avatar-black"></div>Cellan</div>
+        <div class="friend-item"><div class="avatar-black"></div>Jayme</div>
+      </div>
+    </div>
+
+    <nav class="bottom-nav">
+      <a href="../index.html" class="nav-item">
+        <img src="../assets/img/message.png"> Chat
+      </a>
+      <a href="about.html" class="nav-item">
+        <img src="../assets/img/AboutMe.png"> About Me
+      </a>
+      <a href="feed.html" class="nav-item">
+        <img src="../assets/img/feed.png"> Feed
+      </a>
+      <a href="profile.html" class="nav-item">
+        <img src="../assets/img/user.png"> Khassy
+      </a>
+    </nav>
+
+  </div>
+</body>
+</html>
