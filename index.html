@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chat - CatSandraSM</title>
+  <link rel="stylesheet" href="src/css/style.css">
+  <script>
+    if (!localStorage.getItem("isLoggedIn")) {
+      window.location.href = "pages/login.html";
+    }
+  </script>
+</head>
+<body>
+  <div class="app-container">
+    
+    <header class="top-header">
+      <div class="header-left">
+        <img src="assets/img/logo.png" class="peeking-cat">
+        <button class="logo-btn">CatSandraSM</button>
+      </div>
+      <img src="assets/img/camera.png" class="camera-logo">
+    </header>
+
+    <input type="text" class="search-bar" placeholder="Search">
+
+    <div style="background-color: var(--box-bg); padding: 25px; border-radius: 5px;">
+      
+      <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 30px;">
+        <div style="display: flex; gap: 15px; align-items: center;">
+          <div class="avatar-black" style="width: 60px; height: 60px;"></div>
+          <div>
+            <p style="margin: 0; font-size: 15px;">Khassandra</p>
+            <p style="margin: 5px 0 0 0; font-size: 12px;">Naa ems chika sa u</p>
+          </div>
+        </div>
+        <span style="font-size: 11px;">1minute ago</span>
+      </div>
+
+      <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 30px;">
+        <div style="display: flex; gap: 15px; align-items: center;">
+          <div class="avatar-black" style="width: 60px; height: 60px;"></div>
+          <div>
+            <p style="margin: 0; font-size: 15px;">Louise</p>
+            <p style="margin: 5px 0 0 0; font-size: 12px;">Naa na daw uyab imo crush bai</p>
+          </div>
+        </div>
+        <span style="font-size: 11px;">10yrs ago</span>
+      </div>
+
+      <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 30px;">
+        <div style="display: flex; gap: 15px; align-items: center;">
+          <div class="avatar-black" style="width: 60px; height: 60px;"></div>
+          <div>
+            <p style="margin: 0; font-size: 15px;">Cellan</p>
+            <p style="margin: 5px 0 0 0; font-size: 12px;">Nag cheat daw si kuan kay kuan</p>
+          </div>
+        </div>
+        <span style="font-size: 11px;">2hrs ago</span>
+      </div>
+
+      <div style="display: flex; justify-content: space-between; align-items: flex-start;">
+        <div style="display: flex; gap: 15px; align-items: center;">
+          <div class="avatar-black" style="width: 60px; height: 60px;"></div>
+          <div>
+            <p style="margin: 0; font-size: 15px;">Jayme</p>
+            <p style="margin: 5px 0 0 0; font-size: 12px;">Adto ta Thailand ta</p>
+          </div>
+        </div>
+        <span style="font-size: 11px;">1hr ago</span>
+      </div>
+
+    </div>
+
+    <nav class="bottom-nav">
+      <a href="index.html" class="nav-item">
+        <img src="assets/img/message.png"> Chat
+      </a>
+      <a href="pages/about.html" class="nav-item">
+        <img src="assets/img/AboutMe.png"> About Me
+      </a>
+      <a href="pages/feed.html" class="nav-item">
+        <img src="assets/img/feed.png"> Feed
+      </a>
+      <a href="pages/profile.html" class="nav-item">
+        <img src="assets/img/user.png"> Khassy
+      </a>
+    </nav>
+
+  </div>
+</body>
+</html>

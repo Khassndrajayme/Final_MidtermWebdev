@@ -1,0 +1,238 @@
+body {
+  background-color: #ffffff;
+  display: flex;
+  justify-content: center;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  color: #000000;
+}
+
+/* Saur mao ni ang phone container na mag hold sa every page */
+.app-container {
+  background-color: #abcca0;
+  width: 500px;
+  padding: 20px;
+}
+
+/* Header */
+.top-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+.header-left {
+  display: flex;
+  align-items: center;
+}
+.peeking-cat {
+  width: 70px;
+}
+.logo-btn {
+  background-color: #8eb37c;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-left: 15px;
+  padding-right: 15px;
+  margin-left: 10px;
+  font-size: 12px;
+  color: #000000;
+}
+.camera-logo {
+  width: 50px;
+}
+
+/* Search bar */
+.search-bar {
+  width: 470px;
+  padding: 10px;
+  background-color: #abcca0;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Chat page */
+.chat-box {
+  background-color: #8eb37c;
+  padding: 25px;
+}
+.chat-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+.chat-user {
+  display: flex;
+  align-items: center;
+}
+.chat-avatar {
+  width: 60px;
+  height: 60px;
+  background-color: #000000;
+}
+.chat-text {
+  margin-left: 15px;
+}
+.chat-name {
+  margin-top: 0;
+  margin-bottom: 0;
+  font-size: 15px;
+}
+.chat-message {
+  margin-top: 5px;
+  margin-bottom: 0;
+  font-size: 12px;
+}
+.chat-time {
+  font-size: 11px;
+}
+
+/* Feed page */
+.feed-card {
+  display: flex;
+  margin-bottom: 20px;
+}
+.feed-img {
+  width: 160px;
+}
+.feed-content {
+  background-color: #8eb37c;
+  padding: 15px;
+  margin-left: 15px;
+  width: 230px;
+}
+.feed-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+.feed-avatar {
+  width: 35px;
+  height: 35px;
+  background-color: #000000;
+  margin-right: 10px;
+}
+.feed-name {
+  font-weight: bold;
+}
+.feed-text {
+  font-size: 13px;
+}
+
+/* Profile page */
+.profile-section {
+  background-color: #8eb37c;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+.profile-top {
+  display: flex;
+  justify-content: space-between;
+}
+.profile-user {
+  text-align: center;
+}
+.profile-img {
+  width: 90px;
+}
+.note-box {
+  background-color: #abcca0;
+  padding: 15px;
+  width: 200px;
+}
+.highlight-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-top: 15px;
+}
+.highlight-img {
+  width: 130px;
+}
+.friends-row {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 15px;
+}
+.friend-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 12px;
+}
+.friend-avatar {
+  width: 55px;
+  height: 55px;
+  background-color: #000000;
+  margin-bottom: 5px;
+}
+
+/* About page */
+.about-text {
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+/* Login and Signup pages */
+.auth-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 50px;
+}
+.auth-title {
+  display: flex;
+  align-items: center;
+  margin-bottom: 40px;
+}
+.input-box {
+  width: 250px;
+  padding: 12px;
+  margin-bottom: 15px;
+  background-color: #abcca0;
+  text-align: center;
+  font-size: 14px;
+}
+.auth-links {
+  display: flex;
+  justify-content: space-between;
+  width: 250px;
+  margin-top: 40px;
+}
+.small-btn {
+  background-color: #8eb37c;
+  color: #000000;
+  font-size: 13px;
+  padding: 10px;
+}
+.enter-btn {
+  width: 250px;
+  background-color: #6a8c5a;
+  color: #ffffff;
+  text-align: center;
+  padding-top: 12px;
+  padding-bottom: 12px;
+  margin-top: 30px;
+}
+
+/* Bottom navigation */
+.bottom-nav {
+  display: flex;
+  justify-content: space-around;
+  background-color: #8eb37c;
+  padding: 15px;
+  margin-top: 30px;
+}
+.nav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #000000;
+  font-size: 14px;
+}
+.nav-img {
+  width: 45px;
+  height: 45px;
+  margin-bottom: 5px;
+}
