@@ -6,7 +6,6 @@
 </head>
 <body>
   <div class="app-container">
-
     <div class="auth-wrapper">
 
       <div class="auth-title">
@@ -16,17 +15,20 @@
 
       <p>Input Info to Signup</p>
 
-      <input type="text" class="input-box" placeholder="USERNAME">
-      <input type="password" class="input-box" placeholder="PASSWORD">
+      <input type="text" id="username" class="input-box" placeholder="USERNAME">
+      <input type="password" id="password" class="input-box" placeholder="PASSWORD">
 
       <div class="auth-links">
         <a href="login.html" class="small-btn">Login</a>
-        <button class="small-btn">Forgot Password?</button>
+        <button type="button" class="small-btn" onclick="forgotPassword()">Forgot Password?</button>
       </div>
 
-      <a href="../index.html" class="enter-btn">ENTER APP</a>
+      <div id="enterArea">
+        <button type="button" class="enter-btn" onclick="enterApp('Welcome, ')">ENTER APP</button>
+      </div>
 
     </div>
   </div>
+  <script src="../src/js/main.js"></script>
 </body>
 </html>
