@@ -1,6 +1,6 @@
 # CatSandraSM  
 
-Welcome to CatSandraSM—your purr-fectly secure and cozy corner of the internet! 
+Welcome to CatSandraSM, your purr-fectly secure and cozy corner of the internet! 
 
 I built CatSandraSM because I believe connecting with friends shouldn't mean sacrificing your privacy. Inspired by the cozy, easy-to-use feel of chat apps and designed with a soft, minimalist touch, this platform puts your safety first. No intrusive AI tracking, no data spying, just a lightweight space where you can share your thoughts, chat with your favorite people, and express yourself freely.
 
