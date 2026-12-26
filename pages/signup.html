@@ -3,6 +3,7 @@
 <head>
   <title>Signup - CatSandraSM</title>
   <link rel="stylesheet" href="../src/css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
 </head>
 <body>
   <div class="app-container">
@@ -16,6 +17,7 @@
       <p>Input Info to Signup</p>
 
       <input type="text" id="username" class="input-box" placeholder="USERNAME">
+      <input type="email" id="email" class="input-box" placeholder="EMAIL">
       <input type="password" id="password" class="input-box" placeholder="PASSWORD">
 
       <div class="auth-links">
@@ -24,7 +26,7 @@
       </div>
 
       <div id="enterArea">
-        <button type="button" class="enter-btn" onclick="enterApp('Welcome, ')">ENTER APP</button>
+        <button type="button" class="enter-btn" onclick="signupUser()">ENTER APP</button>
       </div>
 
     </div>

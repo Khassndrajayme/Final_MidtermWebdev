@@ -3,6 +3,7 @@
 <head>
   <title>Feed - CatSandraSM</title>
   <link rel="stylesheet" href="../src/css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
 </head>
 <body>
   <div class="app-container">
@@ -17,27 +18,12 @@
 
     <input type="text" class="search-bar" placeholder="Search">
 
-    <div class="feed-card">
-      <img src="../assets/img/feed1.png" class="feed-img">
-      <div class="feed-content">
-        <div class="feed-header">
-          <div class="feed-avatar"></div>
-          <p class="feed-name">StreamerKo</p>
-        </div>
-        <p class="feed-text">When the human leaves the room to live their real life, but you still have to put in your mandatory shift as a 24/7 internet-famous kibble influencer.</p>
-      </div>
+    <div class="profile-section">
+      <input type="text" id="postContent" class="input-box" placeholder="What's on your mind?">
+      <button type="button" class="small-btn" onclick="createPost()">Post</button>
     </div>
 
-    <div class="feed-card">
-      <img src="../assets/img/feed2.png" class="feed-img">
-      <div class="feed-content">
-        <div class="feed-header">
-          <div class="feed-avatar"></div>
-          <p class="feed-name">StreamerKo</p>
-        </div>
-        <p class="feed-text">Pag-abot sa crush nga wa'y klaro, minghoy na dayon ang dughan, master! Pagka-reply niya og period ra, mura ka'g gipasagdan sa uwan unya nanglakaw na lang ang katapusan nimong paglaum.</p>
-      </div>
-    </div>
+    <div id="feedList"></div>
 
     <div class="bottom-nav">
       <a href="../index.html" class="nav-item">
@@ -58,5 +44,7 @@
       </a>
     </div>
   </div>
+  <script src="../src/js/main.js"></script>
+  <script>loadPosts();</script>
 </body>
 </html>

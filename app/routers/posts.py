@@ -18,6 +18,7 @@ async def get_all_posts():
 @router.post("/", summary="Create a new post")
 async def create_post(post: Post):
     with Session(engine) as session:
+        post.id = None
         session.add(post)
         session.commit()
         session.refresh(post)
